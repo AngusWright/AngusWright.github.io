@@ -95,7 +95,7 @@ to my career can be found below:
 <!-- publication-metrics:start -->
 ## Publication & Citation Metrics
 
-According to [NASA ADS/SciX](https://ui.adsabs.harvard.edu/user/libraries/atjyraxzSK2XrjBBD_RgTQ), as of 26 November 2026:
+According to [NASA ADS/SciX](https://ui.adsabs.harvard.edu/user/libraries/atjyraxzSK2XrjBBD_RgTQ), as of 27 November 2026:
 
 <table>
   <thead>
@@ -113,8 +113,8 @@ According to [NASA ADS/SciX](https://ui.adsabs.harvard.edu/user/libraries/atjyra
     </tr>
     <tr>
       <th scope="row">Total citations</th>
-      <td align="right">13,029</td>
-      <td align="right">12,946</td>
+      <td align="right">13,038</td>
+      <td align="right">12,947</td>
     </tr>
     <tr>
       <th scope="row">Average citations per publication</th>
@@ -133,7 +133,7 @@ According to [NASA ADS/SciX](https://ui.adsabs.harvard.edu/user/libraries/atjyra
     </tr>
     <tr>
       <th scope="row">i10-index</th>
-      <td align="right">120</td>
+      <td align="right">121</td>
       <td align="right">118</td>
     </tr>
   </tbody>
