@@ -95,7 +95,7 @@ to my career can be found below:
 <!-- publication-metrics:start -->
 ## Publication & Citation Metrics
 
-According to [NASA ADS/SciX](https://ui.adsabs.harvard.edu/user/libraries/atjyraxzSK2XrjBBD_RgTQ), as of 6 December 2026:
+According to [NASA ADS/SciX](https://ui.adsabs.harvard.edu/user/libraries/atjyraxzSK2XrjBBD_RgTQ), as of 7 December 2026:
 
 <table>
   <thead>
@@ -113,17 +113,17 @@ According to [NASA ADS/SciX](https://ui.adsabs.harvard.edu/user/libraries/atjyra
     </tr>
     <tr>
       <th scope="row">Total citations</th>
-      <td align="right">13,161</td>
-      <td align="right">13,069</td>
+      <td align="right">13,208</td>
+      <td align="right">13,112</td>
     </tr>
     <tr>
       <th scope="row">Average citations per publication</th>
-      <td align="right">60.1</td>
-      <td align="right">81.2</td>
+      <td align="right">60.3</td>
+      <td align="right">81.4</td>
     </tr>
     <tr>
       <th scope="row">Median citations per publication</th>
-      <td align="right">13</td>
+      <td align="right">15</td>
       <td align="right">27</td>
     </tr>
     <tr>
@@ -139,7 +139,7 @@ According to [NASA ADS/SciX](https://ui.adsabs.harvard.edu/user/libraries/atjyra
   </tbody>
 </table>
 
-These citation counts include 1,394 self-citations. See the
+These citation counts include 1,396 self-citations. See the
 [full ADS/SciX metrics report](https://scixplorer.org/search/metrics?q=docs%28library%2FatjyraxzSK2XrjBBD_RgTQ%29)
 for additional normalized citation, readership, and download statistics.
 <!-- publication-metrics:end -->
