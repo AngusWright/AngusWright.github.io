@@ -172,4 +172,20 @@ According to [NASA ADS/SciX](https://ui.adsabs.harvard.edu/user/libraries/atjyra
 These citation counts include 1,396 self-citations. See the
 [full ADS/SciX metrics report](https://scixplorer.org/search/metrics?q=docs%28library%2FatjyraxzSK2XrjBBD_RgTQ%29)
 for additional normalized citation, readership, and download statistics.
+
+
+### Publication Themes
+
+![Venn diagram of publication themes](./assets/img/publication-themes.svg)
+
+The diagram classifies 237 publication records from
+[OpenAlex](https://openalex.org/authors/https://orcid.org/0000-0001-7363-7932) by title,
+using the themes LSS & Cosmology, Galaxy Evolution, Astroinformatics, and ML/AI.
+Each number counts records in that exact combination of themes; 62 records
+match none. Areas are schematic, not proportional to counts.
+
+These automated keyword classifications are indicative, not a scientific assessment.
+OpenAlex coverage differs from the ADS library above, and preprint, journal, and
+catalogue records may appear separately.
+[Download the classifications and matched keywords](./assets/publication-themes.csv).
 <!-- publication-metrics:end -->
