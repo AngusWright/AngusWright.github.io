@@ -179,9 +179,12 @@ for additional normalized citation, readership, and download statistics.
 ![Venn diagram of publication themes](./assets/img/publication-themes.svg)
 
 The diagram classifies 237 publication records from
-[OpenAlex](https://openalex.org/works?page=1&filter=authorships.author.id:a5021278661) by title,
+[OpenAlex](https://openalex.org/works?page=1&filter=authorships.author.id:a5021278661)
+using titles and available abstracts,
 using the themes LSS & Cosmology, Galaxy Evolution, Astroinformatics, and ML/AI.
-Each number counts records in that exact combination of themes; 62 records
+Abstracts are available for 225 records; the remaining
+12 are classified using titles only.
+Each number counts records in that exact combination of themes; 8 records
 match none. Areas are schematic, not proportional to counts.
 
 These automated keyword classifications are indicative, not a scientific assessment.
