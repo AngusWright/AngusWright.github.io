@@ -18,20 +18,29 @@ title: Dr Angus H. Wright
 email: awright@astro.rub.de
 logo: assets/img/AngusHWright.jpg
 description: >- # this means to ignore newlines until "baseurl:"
-  Research Fellow in Astronomy, working at the Ruhr-University Bochum.
+  Junior Research Group Leader in Astronomy, working at the Ruhr University Bochum.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://anguswright.github.io/" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: AstroAngus
 github_username:  AngusWright
+navigation:
+  - title: Profile
+    url: /
+  - title: Publications
+    url: /publications.html
+  - title: Lectures
+    url: /lectures.html
+  - title: CV
+    url: /CV.html
+  - title: Links
+    url: /links.html
 
 # Build settings
-#markdown: kramdown
 markdown: CommonMarkGhPages
 commonmark:
   options: ["UNSAFE"]
-remote_theme: pages-themes/minimal@v0.2.0
 plugins:
-  - jekyll-remote-theme # add this line to the plugins list if you already have one
+  - jekyll-seo-tag
 
 # Exclude from processing.
 # The following items will not be processed, by default. Create a custom list
@@ -39,6 +48,8 @@ plugins:
 exclude:
   - Gemfile
   - Gemfile.lock
+  - README.md
+  - scripts/
   - node_modules
   - vendor/bundle/
   - vendor/cache/

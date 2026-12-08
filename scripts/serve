@@ -1,0 +1,16 @@
+#!/usr/bin/env sh
+set -eu
+
+cd "$(dirname "$0")/.."
+
+if ! command -v bundle >/dev/null 2>&1; then
+  echo "Bundler is required. Install Ruby $(cat .ruby-version), then run: gem install bundler" >&2
+  exit 1
+fi
+
+if ! bundle check >/dev/null 2>&1; then
+  bundle config set --local path vendor/bundle
+  bundle install
+fi
+
+exec bundle exec jekyll serve --livereload "$@"

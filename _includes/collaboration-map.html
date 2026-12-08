@@ -1,0 +1,65 @@
+<div class="network-intro">
+  <p>
+    This map shows collaborators represented in my long-form CV. Locations are inferred from the affiliations recorded
+    on our shared publications, with each collaborator assigned to their most frequent publication-time institution.
+    Dashed links connect the main author in Bochum to collaborator locations; solid links connect institutions whose
+    coauthors appear together on publications in the CV.
+  </p>
+  <p class="network-note">
+    Publication and affiliation metadata are supplied by
+    <a href="https://openalex.org/">OpenAlex</a> and update whenever the CV is rebuilt.
+  </p>
+</div>
+
+<div
+  class="network-explorer"
+  data-network-map
+  data-network-source="{{ '/assets/cv/collaboration-network.json' | relative_url }}"
+>
+  <div class="network-summary" aria-live="polite" data-network-summary>
+    <span>Loading collaboration data…</span>
+  </div>
+
+  <form class="network-controls" data-network-controls>
+    <label>
+      Find a collaborator or institution
+      <input type="search" placeholder="Search names, institutions, or cities" data-network-search>
+    </label>
+    <label>
+      Minimum shared publications
+      <span class="network-range-value" data-network-min-value>2</span>
+      <input type="range" min="1" max="10" value="2" data-network-min>
+    </label>
+    <label>
+      Publication year
+      <select data-network-year>
+        <option value="all">All years</option>
+      </select>
+    </label>
+    <label class="network-checkbox">
+      <input type="checkbox" checked data-network-lines>
+      Show author and coauthor links
+    </label>
+  </form>
+
+  <div class="network-layout">
+    <div
+      id="collaboration-map"
+      class="collaboration-map"
+      role="application"
+      aria-label="Interactive world map of collaborator affiliations"
+      data-network-canvas
+    ></div>
+    <aside class="network-results" aria-labelledby="network-results-title">
+      <h2 id="network-results-title">Leading locations</h2>
+      <div data-network-results></div>
+    </aside>
+  </div>
+
+  <p class="network-status" role="status" data-network-status></p>
+  <noscript>
+    <p>This map requires JavaScript. The collaboration dataset remains available as
+      <a href="{{ '/assets/cv/collaboration-network.json' | relative_url }}">JSON</a>.
+    </p>
+  </noscript>
+</div>
