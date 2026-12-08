@@ -5,7 +5,8 @@ Personal academic website for Dr Angus H. Wright, built with Jekyll and deployed
 ## Editing the website
 
 Page content lives in the Markdown files at the repository root, including [`index.md`](index.md),
-[`publications.md`](publications.md), [`lectures.md`](lectures.md), [`CV.md`](CV.md), and [`links.md`](links.md).
+[`publications.md`](publications.md), [`lectures.md`](lectures.md), [`astroinformatics.md`](astroinformatics.md),
+[`CV.md`](CV.md), and [`links.md`](links.md).
 Site-wide details and navigation links live in [`_config.yml`](_config.yml).
 
 The visual presentation is separated into:

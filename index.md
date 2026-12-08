@@ -23,7 +23,8 @@ mediocre golfer.
 ## Explore
 
 - [Publications](./publications.html) — publication profiles, citation metrics, and the interactive collaboration network.
-- [Lectures](./lectures.html) — teaching philosophy, course materials, recordings, and astroinformatics demonstrations.
+- [Lectures](./lectures.html) — teaching philosophy, course materials, and lecture recordings.
+- [Astroinformatics](./astroinformatics.html) — interactive demonstrations for statistical inference and astronomy.
 - [Curriculum Vitae](./CV.html) — searchable interactive long-form academic CV, with PDF download options.
 - [Useful Links](./links.html) — academic presentations, outreach, professional profiles, and related organisations.
 
