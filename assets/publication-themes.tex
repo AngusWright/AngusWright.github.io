@@ -1,0 +1,39 @@
+% Generated from OpenAlex on 2026-12-07; 237 records.
+% Abstracts available for 225 of 237 records.
+\textbf{Thematic Distribution}: \\
+\,\, {\textit{\small Thematic classifications estimated via keyword matching of titles and available OpenAlex abstracts}}
+
+\begin{table}[ht]
+  \centering
+  \begin{minipage}{\textwidth}
+    \label{tab:wright-publication-themes}
+    \begin{tabular}{lrrrr}
+      \hline
+      \textbf{Theme} & $N_p$ & $N_c$ & \textbf{$\langle N_{\mathrm{a}}/N_p \rangle$} & \textbf{$\langle N_c/N_p\rangle$}
+      \\
+      \hline
+      Astroinformatics & 194 & 12216 & 27 & 10 \\
+      LSS \& Cosmology & 140 & 9886 & 25 & 11.5 \\
+      Galaxy evolution & 63 & 3867 & 17 & 22 \\
+      Machine learning \& AI & 28 & 1229 & 19.5 & 17.5 \\
+      Other & 8 & 215 & 13 & 0 \\
+      \hline
+    \end{tabular}
+
+    \vspace{2mm}
+    \footnotesize
+    \noindent
+    \textbf{Notes:} \\
+    Individual papers can have multiple classifications (except `other', which is
+    populated with papers not covered by the other themes). \\
+    $N_p$: Number of publications\\
+    $N_c$: Number of citations \\
+    $N_a$: Number of authors \\
+    $\langle\cdot\rangle$: median over sample; final two columns report
+    authors per paper and citations per paper, respectively. \\
+    Empty samples have undefined medians, shown as --. \\
+    Records without an OpenAlex abstract are classified using their titles only. \\
+    Counts use OpenAlex records, which can include separate preprint, journal,
+    and catalogue entries; coverage differs from the ADS library.
+  \end{minipage}
+\end{table}

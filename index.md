@@ -26,3 +26,4 @@ mediocre golfer.
 - [Lectures](./lectures.html) — teaching philosophy, course materials, recordings, and astroinformatics demonstrations.
 - [Curriculum Vitae](./CV.html) — searchable interactive long-form academic CV, with PDF download options.
 - [Useful Links](./links.html) — academic presentations, outreach, professional profiles, and related organisations.
+
