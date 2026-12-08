@@ -17,7 +17,7 @@ from urllib.request import Request, urlopen
 ROOT = Path(__file__).resolve().parent.parent
 PUBLICATIONS = ROOT / "publications.md"
 ORCID = "0000-0001-7363-7932"
-LIBRARY_URL = "https://ui.adsabs.harvard.edu/user/libraries/atjyraxzSK2XrjBBD_RgTQ"
+LIBRARY_URL = "https://scixplorer.org/public-libraries/atjyraxzSK2XrjBBD_RgTQ"
 REPORT_URL = f"https://scixplorer.org/search/metrics?q=orcid%3A{ORCID}"
 READER_URL = f"https://r.jina.ai/{REPORT_URL}"
 START_MARKER = "<!-- publication-metrics:start -->"

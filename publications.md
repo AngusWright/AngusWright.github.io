@@ -7,14 +7,14 @@ leaflet: true
 
 ## Publication Profiles
 
-- NASA ADS/SciX: [AHWPublications](https://ui.adsabs.harvard.edu/user/libraries/atjyraxzSK2XrjBBD_RgTQ)
+- NASA ADS/SciX: [AHWPublications](https://scixplorer.org/public-libraries/atjyraxzSK2XrjBBD_RgTQ)
 - ORCID: [0000-0001-7363-7932](https://orcid.org/0000-0001-7363-7932)
 - ResearchGate: [Dr Angus H. Wright](https://www.researchgate.net/profile/Angus-Wright-3)
 
 <!-- publication-metrics:start -->
 ## Publication & Citation Metrics
 
-According to [NASA ADS/SciX](https://ui.adsabs.harvard.edu/user/libraries/atjyraxzSK2XrjBBD_RgTQ), as of 8 December 2026:
+According to [NASA ADS/SciX](https://scixplorer.org/public-libraries/atjyraxzSK2XrjBBD_RgTQ), as of 8 December 2026:
 
 <table>
   <thead>
