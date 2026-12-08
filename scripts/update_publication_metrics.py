@@ -79,7 +79,12 @@ def render_section(report: str) -> str:
         ("i10-index", i10_index),
     )
     table_rows = "\n".join(
-        f"| {label} | {display_number(total)} | {display_number(refereed)} |"
+        f"""\
+    <tr>
+      <th scope="row">{label}</th>
+      <td align="right">{display_number(total)}</td>
+      <td align="right">{display_number(refereed)}</td>
+    </tr>"""
         for label, (total, refereed) in rows
     )
 
@@ -89,9 +94,18 @@ def render_section(report: str) -> str:
 
 According to [NASA ADS/SciX]({LIBRARY_URL}), as of {updated}:
 
-| Metric | All publications | Refereed publications |
-|:--|--:|--:|
+<table>
+  <thead>
+    <tr>
+      <th scope="col">Metric</th>
+      <th scope="col" align="right">All publications</th>
+      <th scope="col" align="right">Refereed publications</th>
+    </tr>
+  </thead>
+  <tbody>
 {table_rows}
+  </tbody>
+</table>
 
 These citation counts include {display_number(self_citations)} self-citations. See the
 [full ADS/SciX metrics report]({REPORT_URL})
