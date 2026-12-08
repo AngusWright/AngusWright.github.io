@@ -27,39 +27,39 @@ According to [NASA ADS/SciX](https://scixplorer.org/public-libraries/atjyraxzSK2
   <tbody>
     <tr>
       <th scope="row">Publications</th>
-      <td align="right">151</td>
-      <td align="right">140</td>
+      <td align="right">219</td>
+      <td align="right">161</td>
     </tr>
     <tr>
       <th scope="row">Total citations</th>
-      <td align="right">12,320</td>
-      <td align="right">12,300</td>
+      <td align="right">13,229</td>
+      <td align="right">13,130</td>
     </tr>
     <tr>
       <th scope="row">Average citations per publication</th>
+      <td align="right">60.4</td>
       <td align="right">81.6</td>
-      <td align="right">87.9</td>
     </tr>
     <tr>
       <th scope="row">Median citations per publication</th>
-      <td align="right">24</td>
-      <td align="right">27.5</td>
+      <td align="right">15</td>
+      <td align="right">27</td>
     </tr>
     <tr>
       <th scope="row">h-index</th>
-      <td align="right">53</td>
-      <td align="right">53</td>
+      <td align="right">57</td>
+      <td align="right">57</td>
     </tr>
     <tr>
       <th scope="row">i10-index</th>
-      <td align="right">107</td>
-      <td align="right">106</td>
+      <td align="right">123</td>
+      <td align="right">120</td>
     </tr>
   </tbody>
 </table>
 
-These citation counts include 996 self-citations. See the
-[full ADS/SciX metrics report](https://scixplorer.org/search/metrics?q=orcid%3A0000-0001-7363-7932)
+These citation counts include 1,396 self-citations. See the
+[full ADS/SciX metrics report](https://scixplorer.org/search/metrics?q=docs(library/atjyraxzSK2XrjBBD_RgTQ))
 for additional normalized citation, readership, and download statistics.
 <!-- publication-metrics:end -->
 
