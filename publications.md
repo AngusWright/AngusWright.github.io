@@ -14,7 +14,7 @@ leaflet: true
 <!-- publication-metrics:start -->
 ## Publication & Citation Metrics
 
-According to [NASA ADS/SciX](https://scixplorer.org/public-libraries/atjyraxzSK2XrjBBD_RgTQ), as of 9 December 2026:
+According to [NASA ADS/SciX](https://scixplorer.org/public-libraries/atjyraxzSK2XrjBBD_RgTQ), as of 10 December 2026:
 
 <table>
   <thead>
@@ -32,13 +32,13 @@ According to [NASA ADS/SciX](https://scixplorer.org/public-libraries/atjyraxzSK2
     </tr>
     <tr>
       <th scope="row">Total citations</th>
-      <td align="right">12,322</td>
-      <td align="right">12,302</td>
+      <td align="right">12,317</td>
+      <td align="right">12,297</td>
     </tr>
     <tr>
       <th scope="row">Average citations per publication</th>
       <td align="right">81.6</td>
-      <td align="right">87.9</td>
+      <td align="right">87.8</td>
     </tr>
     <tr>
       <th scope="row">Median citations per publication</th>
